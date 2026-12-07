@@ -1,0 +1,8 @@
+bin/
+obj/
+publish/
+*.user
+Zeiterfassung.json
+Zeiterfassung.db
+Zeiterfassung.db-wal
+Zeiterfassung.db-shm
